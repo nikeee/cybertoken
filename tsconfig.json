@@ -11,9 +11,7 @@
     "removeComments": true,
     "newLine": "lf",
 
-    "types": [
-      "node"
-    ],
+    "types": ["node"],
 
     "erasableSyntaxOnly": true,
     "allowImportingTsExtensions": true,
