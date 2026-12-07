@@ -20,12 +20,12 @@
   "main": "dist/index.mjs",
   "types": "dist/index.d.mts",
   "scripts": {
-    "build": "tsdown",
-    "ci": "oxlint --type-aware --type-check --deny-warnings -f github",
+    "build": "vp pack",
+    "ci": "vp lint --type-aware --type-check --deny-warnings -f github",
     "docs": "typedoc",
-    "format": "oxfmt",
-    "lint": "oxlint --type-aware",
-    "lint:fix": "oxlint --type-aware --fix",
+    "format": "vp fmt",
+    "lint": "vp lint --type-aware",
+    "lint:fix": "vp lint --type-aware --fix",
     "test": "tsc --noEmit && node --test",
     "test:coverage": "node --test --experimental-test-coverage",
     "prepublishOnly": "npm run build"
@@ -33,11 +33,11 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "expect": "^30.5.2",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2008",
-    "tsdown": "^0.23.7",
-    "typedoc": "^0.28.20"
+    "typedoc": "^0.28.20",
+    "vite-plus": "1.9.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0"
   },
   "engines": {
     "node": ">=20"
